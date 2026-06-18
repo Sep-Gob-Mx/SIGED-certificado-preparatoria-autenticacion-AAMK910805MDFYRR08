@@ -1,0 +1,2 @@
+# SIGED-certificado-preparatoria-autenticacion-AAMK910805MDFYRR08
+AAMK910805MDFYRR08
